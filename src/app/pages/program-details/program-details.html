@@ -1,0 +1,112 @@
+<div class="page">
+
+  <!-- IMAGE HEADER -->
+  <div class="image-container">
+    <img src="" alt="Program Image">
+
+    <button class="icon back">
+      <span class="material-icons">arrow_back</span>
+    </button>
+
+    <div class="top-icons">
+      <button class="icon">
+        <span class="material-icons">favorite_border</span>
+      </button>
+      <button class="icon">
+        <span class="material-icons">share</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- CONTENT CARD -->
+  <div class="card slide-up">
+
+    <h2>
+      Environmental Systems Sciences /
+      Climate and Environmental Monitoring
+    </h2>
+
+    <p class="university">
+      University of Liverpool — United States
+    </p>
+
+    <div class="stats">
+      <div>
+        <span class="material-icons">visibility</span>
+        191,126 Views
+      </div>
+      <div>
+        <span class="material-icons">analytics</span>
+        293,612 Impressions
+      </div>
+    </div>
+
+    <!-- PROGRAM BREAKDOWN -->
+    <h3>Program Breakdown</h3>
+
+    <div class="breakdown">
+
+      <div class="item">
+        <span class="material-icons">schedule</span>
+        <div>
+          <strong>2 Years</strong>
+          <small>Duration</small>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="material-icons">school</span>
+        <div>
+          <strong>Masters</strong>
+          <small>Level</small>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="material-icons">payments</span>
+        <div>
+          <strong>$37,706</strong>
+          <small>Per Semester</small>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="material-icons">location_city</span>
+        <div>
+          <strong>On Campus</strong>
+          <small>Attendance</small>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="material-icons">event_available</span>
+        <div>
+          <strong>Fulltime</strong>
+          <small>Attendance</small>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- DESCRIPTION -->
+    <h3>Description</h3>
+
+    <div class="description" [class.expanded]="expanded()">
+      <p>
+        Studying Environmental Systems Sciences / Climate and Environmental
+        Monitoring at the University of Graz opens up a world of opportunities.
+        By combining various disciplines and developing cross-sectional
+        environmental expertise, students are trained to develop improved
+        strategies and solutions...
+      </p>
+    </div>
+
+    <button class="read-more" (click)="toggleRead()">
+      {{ expanded() ? 'Read less' : 'Read more' }}
+      <span class="material-icons">
+        {{ expanded() ? 'expand_less' : 'expand_more' }}
+      </span>
+    </button>
+
+  </div>
+</div>
